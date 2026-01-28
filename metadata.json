@@ -1,0 +1,8 @@
+{
+  "name": "AI-Care: Accessible Healthcare Diagnostics",
+  "description": "A feasibility prototype for early healthcare diagnostics in underserved communities, using Gemini-powered symptom analysis to predict risk levels and provide preliminary guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
